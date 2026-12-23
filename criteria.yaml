@@ -19,7 +19,7 @@ localizacao:
   # este ponto entra na nota, então quanto mais perto, melhor a pontuação —
   # é o que faz Caçapava valer mais que Cunha sem excluir nenhuma das duas.
   # null desliga tanto o filtro de raio quanto o bônus de proximidade.
-  centro: "Monteiro Lobato, SP"
+  centro: "Toledo, PR"
 
   # Bônus de proximidade em 4 níveis (2026-08-13, traduzido a mão de 2 mapas
   # desenhados pelo dono -- ver SESSION_NOTES, ainda não confirmados município
@@ -37,10 +37,8 @@ localizacao:
   # 2026-10-13 (pedido do dono): a melhor zona é a faixa inteira de Monteiro
   # Lobato até Sapucaí-Mirim/São Bento, não só o entorno imediato -- inclui
   # Santo Antônio do Pinhal (no meio do caminho) e o lado mineiro.
-  zona_melhor: [São Bento do Sapucaí, Sapucaí-Mirim, Pinhalzinho, Francisco Xavier,
-                Santo Antônio do Pinhal, Paraisópolis, Gonçalves, Consolação,
-                Brazópolis, Cruz Vera]
-  zona_boa: [Campos do Jordão, Pindamonhangaba, Taubaté, Tremembé, Ribeirão Grande]
+  zona_melhor: []
+  zona_boa: []
   # Limite de sanidade, não o critério de escolha. A ordenação por proximidade
   # é feita pela nota (ver `proximidade_centro` em terreno/scoring.py), então o
   # raio existe só para cortar o que está claramente fora da região. Estava em
